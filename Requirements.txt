@@ -1,0 +1,8 @@
+Requirements:
+
+pandas
+numpy
+nltk
+scikit-learn
+matplotlib
+seaborn
